@@ -1,5 +1,5 @@
 Void Soluctions - site (nova identidade: preto, azul #2F3BFF e roxo #8A2DFF).
 index.html: site completo e autonomo (logo, imagens e video embutidos). Abra no navegador ou envie para qualquer hospedagem.
-assets/: copias do logo e do video, caso queira reutilizar.
+assets/: copias do logo, do video e da imagem da Newlany.
 Fontes: Google Fonts (Inter), precisa de internet.
-WhatsApp e Instagram: edite os links em index.html.
+Links de WhatsApp, Instagram e do site da Newlany: edite em index.html.
